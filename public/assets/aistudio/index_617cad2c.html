@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>O'Mac Jajan — Minuman & Jajanan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <h1>Minum dulu, <span>jajan</span> sesudahnya.</h1>
+      <p>Minuman dingin, jajanan gurih, mie Indomie yang bikin nagih, dan rental PS buat main bareng. Semua ada di O'Mac Jajan.</p>
+      <div class="btns">
+        <a class="btn btn-y" href="#menu">Lihat menu</a>
+        <a class="btn btn-g" href="https://instagram.com/omacccjajan_" target="_blank" rel="noopener">Ikuti Instagram</a>
+      </div>
+    </div>
+    <div class="badgewrap"><svg class="ring" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="ring" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/></defs><text font-family="Plus Jakarta Sans" font-weight="800" font-size="22" letter-spacing="3" fill="#FFF4E0"><textPath href="#ring" textLength="1060" lengthAdjust="spacing">Minuman &amp; Jajanan ✦ Minuman &amp; Jajanan ✦ Minuman &amp; Jajanan ✦</textPath></text></svg><img class="badgelogo" src="img/logo.webp" alt="Logo O'Mac Jajan"></div>
+  </div>
+</header>
+
+<main>
+  <section class="menu wrap" id="menu">
+    <div class="head">
+      <div>
+        <h2>Menu Ice Drink</h2>
+        <p>Pilih minuman favoritmu, lalu tambahkan ke keranjang.</p>
+      </div>
+    </div>
+    <div class="tabs" role="group" aria-label="Filter menu">
+      <button aria-pressed="true" data-f="Semua">Semua</button>
+      <button aria-pressed="false" data-f="Latte &amp; Kopi">Latte &amp; Kopi</button>
+      <button aria-pressed="false" data-f="Teh &amp; Segar">Teh &amp; Segar</button>
+      <button aria-pressed="false" data-f="Milky">Milky</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="jajan wrap" id="jajan"><h2>Menu Favorit</h2><article class="plater"><div class="pimg"><img src="img/mix-platter.jpg" alt="Mix Platter O'Mac Jajan"></div><div class="ptxt"><span class="tag">Hanya 15K</span><h3>Mix Platter O'Mac</h3><p>Ayam pop, kentang goreng, dan jamur enoki krispy, disiram saus cabe, saus keju, dan saus mayonaise.</p><div class="chips"><span>Ayam pop</span><span>Kentang goreng</span><span>Enoki krispy</span><span>Saus cabe</span><span>Saus keju</span><span>Saus mayonaise</span></div><p class="harga">Rp 15.000</p><div class="pbtns"><a class="p" href="https://wa.me/6282285120017?text=Halo%20O%27Mac%20Jajan%2C%20saya%20mau%20pesan%20Mix%20Platter." target="_blank" rel="noopener">Pesan lewat WhatsApp</a><a class="s" href="https://instagram.com/omacccjajan_" target="_blank" rel="noopener">Lihat di Instagram</a></div></div></article></section>
+
+  <section class="jajan wrap" id="mie"><h2>Mie O'Mac Jajan</h2><div class="mie-cats"><article class="plater"><div class="pimg"><img src="img/mie-goreng.jpg" alt="Indomie Goreng O'Mac Jajan"></div><div class="ptxt"><span class="tag">Mie goreng</span><h3>Indomie Goreng</h3><p>Pilih topping, lalu klik + Tambah untuk masuk ke keranjang.</p><div class="topping-list"><div class="topping"><span>Telur</span><span class="tp-right"><b>Rp 13.000</b><button class="add mie-add" data-n="Indomie Goreng + Telur" aria-label="Tambah Indomie Goreng + Telur">+ Tambah</button></span></div><div class="topping"><span>Sosis</span><span class="tp-right"><b>Rp 13.000</b><button class="add mie-add" data-n="Indomie Goreng + Sosis" aria-label="Tambah Indomie Goreng + Sosis">+ Tambah</button></span></div><div class="topping"><span>Nugget</span><span class="tp-right"><b>Rp 13.000</b><button class="add mie-add" data-n="Indomie Goreng + Nugget" aria-label="Tambah Indomie Goreng + Nugget">+ Tambah</button></span></div><div class="topping"><span>Bakso</span><span class="tp-right"><b>Rp 13.000</b><button class="add mie-add" data-n="Indomie Goreng + Bakso" aria-label="Tambah Indomie Goreng + Bakso">+ Tambah</button></span></div><div class="topping"><span>Ayam Pop</span><span class="tp-right"><b>Rp 15.000</b><button class="add mie-add" data-n="Indomie Goreng + Ayam Pop" aria-label="Tambah Indomie Goreng + Ayam Pop">+ Tambah</button></span></div></div></div></article><article class="plater"><div class="pimg"><img src="img/mie-rebus.jpg" alt="Indomie Rebus O'Mac Jajan"></div><div class="ptxt"><span class="tag">Mie rebus</span><h3>Indomie Rebus</h3><p>Pilih topping, lalu klik + Tambah untuk masuk ke keranjang.</p><div class="topping-list"><div class="topping"><span>Telur</span><span class="tp-right"><b>Rp 13.000</b><button class="add mie-add" data-n="Indomie Rebus + Telur" aria-label="Tambah Indomie Rebus + Telur">+ Tambah</button></span></div><div class="topping"><span>Sosis</span><span class="tp-right"><b>Rp 13.000</b><button class="add mie-add" data-n="Indomie Rebus + Sosis" aria-label="Tambah Indomie Rebus + Sosis">+ Tambah</button></span></div><div class="topping"><span>Bakso</span><span class="tp-right"><b>Rp 13.000</b><button class="add mie-add" data-n="Indomie Rebus + Bakso" aria-label="Tambah Indomie Rebus + Bakso">+ Tambah</button></span></div></div></div></article></div></section>
+<section class="jajan wrap" id="rental"><h2>Rental PS</h2><article class="plater"><div class="pimg"><img src="img/ps-pace.jpg" alt="PACE PS BOX Rental PlayStation"></div><div class="ptxt"><span class="tag">PACE PS BOX</span><h3>Rental PlayStation</h3><p>Main di tempat atau sewa playbox di Jl. Taman Air Mancur (Lapak O'Mac Jajan).</p><div class="topping-list"><div class="topping"><span>Main di tempat<br><small>Per jam</small></span><span class="tp-right"><b>Rp 8.000</b><button class="add mie-add" data-n="Main di tempat 1 jam" aria-label="Tambah Main di tempat 1 jam">+ Tambah</button></span></div><div class="topping"><span>Sewa Playbox<br><small>Minimal 3 jam</small></span><span class="tp-right"><b>Rp 30.000</b><button class="add mie-add" data-n="Sewa Playbox 3 jam" aria-label="Tambah Sewa Playbox 3 jam">+ Tambah</button></span></div><div class="topping"><span>Paket Gadang<br><small>Jam 00.00 s/d 06.00</small></span><span class="tp-right"><b>Rp 50.000</b><button class="add mie-add" data-n="Paket Gadang 00.00-06.00" aria-label="Tambah Paket Gadang 00.00-06.00">+ Tambah</button></span></div></div><p class="note">Dilarang keras menyambungkan PS ke internet. Syarat: KTP.</p><div class="pbtns"><a class="p" href="https://wa.me/6289636371638" target="_blank" rel="noopener">Booking: Jeck</a><a class="p" href="https://wa.me/6285198051191" target="_blank" rel="noopener">Booking: Reni</a></div></div></article></section>
+  <section class="wrap">
+    <div class="acak">
+      <h2>Bingung mau pesan apa?</h2>
+      <p>Biar kami pilihkan minuman untukmu.</p>
+      <div id="acakOut" aria-live="polite">?</div>
+      <button class="btn ghost" id="acak">Acak minuman</button>
+      <button class="btn alt" id="acakAdd" hidden>+ Tambah</button>
+    </div>
+  </section>
+</main>
+
+<footer><div class="logo">O'Mac Jajan</div><p>Minuman &amp; Jajanan</p><div class="contact"><a class="social" href="https://instagram.com/omacccjajan_" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg><span>@omacccjajan_</span></a><a class="social" href="https://wa.me/6282285120017" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 10c0 3 2 5 5 5l1-1.5-2-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z"/></svg><span>+62 822-8512-0017</span></a></div><small>&copy; <span id="yr"></span> O'Mac Jajan</small></footer>
+
+<div class="bar" id="bar">
+  <span id="barTxt">Keranjang (0)</span>
+  <button id="openCart">Lihat pesanan</button>
+</div>
+
+<dialog id="dlg">
+  <h2>Pesananmu</h2>
+  <div id="cartList"></div>
+  <textarea id="ta" readonly aria-label="Teks pesanan"></textarea>
+  <div class="dlg-btns">
+    <button class="s" id="close" type="button">Tutup</button>
+    <button class="p" id="copy" type="button">Salin pesanan</button>
+    <a class="i" id="waBtn" href="https://wa.me/6282285120017" target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
+  </div>
+</dialog>
+
+<script src="js/app.js"></script>
+</body>
+</html>

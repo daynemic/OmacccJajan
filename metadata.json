@@ -1,0 +1,8 @@
+{
+  "name": "Remix O\u0027Mac Jajan \u0026 PACE PS BOX",
+  "description": "UMKM kuliner \u0026 hiburan O\u0027Mac Jajan (EST. 2026) dan rental PlayStation PACE PS BOX. Pesan minuman dingin, jajanan krispi, menu Indomie, dan booking PS langsung via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
